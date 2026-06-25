@@ -8,6 +8,7 @@ const fakeApps = [
   { id: 4, name: 'Text to Speech Apps', likes: 0 },
   { id: 5, name: 'Text to Video Apps', likes: 0 },
   { id: 6, name: 'Music Apps', likes: 0 },
+  { id: 7, name: 'Remio - Local AI Memory', likes: 0 },
 ];
 
 const App = () => {
